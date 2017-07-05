@@ -1,3 +1,3 @@
-Welcome to the peercoin-library wiki!
+Welcome!
 
-Thinking about turning this into a clojure web application :thinking:
+A start: [[Design]] :space_invader:
