@@ -1,4 +1,4 @@
-![](http://imgur.com/a/8Ijgk)
+![](http://i.imgur.com/fgjeOGb.png)
 
 beep boop some words about the system design
 
